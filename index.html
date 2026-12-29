@@ -1,0 +1,1018 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b1030">
+<title>天王星躺著滾｜宇宙冷知識 25 / 240</title>
+<style>
+:root{color-scheme:dark;--gold:#ffdb78;--milk:#fffaf0;--ice:#91eee7;--sub:#c1cae8;--edge:#a1b6ff38;--panel:#20294e90;--tint:#91eee7}
+*{box-sizing:border-box}
+body{margin:0;color:var(--milk);background:#090e29;font:500 16px/1.6 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:hidden}
+#space{position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 74% 42%,#16376080,transparent 48%),radial-gradient(ellipse at 5% 85%,#34225870,transparent 55%),linear-gradient(138deg,#0e1336,#090f2b 64%,#101338)}
+button,select{font:inherit;cursor:pointer;color:inherit;-webkit-tap-highlight-color:transparent}
+button{border:0;background:none;padding:0;display:inline-flex;align-items:center;justify-content:center;transition:background-color .18s,transform .18s,border-color .18s}
+button:hover{background-color:#adbfff22}
+button:active{transform:scale(.95)}
+button:focus-visible,a:focus-visible,canvas:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+svg{display:block;flex:none}
+.icon{width:22px;height:22px;stroke:currentColor;stroke-width:1.9;stroke-linejoin:round;stroke-linecap:round;fill:none}
+[hidden]{display:none!important}
+#app{width:min(89%,1340px);margin:auto;min-height:100svh;display:flex;flex-direction:column;padding:clamp(20px,3vh,46px) 0 clamp(24px,3.7vh,58px)}
+header,.row,.brand,.actions,.stats,.tools,.stat,.speed,.switch,.overhead{display:flex;align-items:center}
+header,.overhead{justify-content:space-between}
+.brand{font-weight:900;font-size:clamp(20px,1.75vw,27px);letter-spacing:.055em;gap:12px}
+.logo{width:2.15em;height:2em;overflow:visible}
+.issue{margin-left:4px;color:#a7b1d7;font:bold 15px/1.4 'Trebuchet MS',Arial,sans-serif;letter-spacing:.055em;display:flex;gap:8px;align-items:center;padding:5px 12px;border-radius:30px;background:#899ce512;border:1px solid #adbff52b}
+.issue b{color:var(--gold)}
+.actions{gap:12px}
+.round,.wide,.speed{background-color:#8297e011;border:1px solid var(--edge);border-radius:40px}
+.round{width:44px;height:44px}
+.wide{padding:0 20px;height:44px;font-weight:700;gap:9px;font-size:15px;letter-spacing:.04em}
+.wide svg{width:18px}
+main{flex:1;display:flex;flex-direction:column}
+#solo{flex:1;display:grid;grid-template-columns:45% 55%;align-items:center;padding:1.6vh 0}
+.copy{padding-left:3.1%;z-index:1;pointer-events:none}
+.copy .tools{pointer-events:auto}
+.eyebrow{display:flex;align-items:center;gap:12px;color:var(--tint);font:800 clamp(13px,1.08vw,16px)/1.4 "Trebuchet MS",Arial,sans-serif;letter-spacing:.23em;margin-bottom:clamp(9px,1.6vh,18px)}
+.eyebrow:after{content:'';width:60px;height:2px;background:linear-gradient(90deg,currentColor,transparent);opacity:.72}
+.eyebrow svg{width:1.3em;height:1.3em}
+h1,h2,p{margin:0}
+h1{font-size:clamp(42px,4.68vw,71px);font-weight:900;letter-spacing:.018em;line-height:1.28;white-space:nowrap;paint-order:stroke fill;-webkit-text-stroke:.022em currentColor;text-shadow:0 .07em #05092480}
+#verb{color:var(--gold);position:relative;display:inline-block;transform:rotate(-3deg);margin-left:.08em}
+#verb:after{content:"";position:absolute;bottom:-.08em;left:0;width:100%;height:.12em;border-radius:50%;border-top:.06em solid var(--gold);transform:rotate(-1deg)}
+#verb svg{position:absolute;right:-.49em;top:-.14em;width:.55em;height:.62em}
+#story{color:#e3e7fa;font-size:clamp(17px,1.42vw,21px);font-weight:500;letter-spacing:.03em;max-width:22em;line-height:1.92;margin-top:clamp(22px,3.3vh,36px);text-wrap:balance}
+#story strong{color:var(--gold);font-weight:800}
+.stats{margin:clamp(22px,3.8vh,44px) 0 clamp(25px,4.7vh,53px);gap:clamp(16px,2vw,32px)}
+.stat{gap:12px}
+.stat+.stat{border-left:1px solid #acb8ec40;padding-left:clamp(16px,2vw,32px)}
+.stat>svg{width:clamp(31px,2.9vw,44px);height:auto;color:#a99cfb}
+.stat+.stat>svg{color:var(--ice)}
+.stat small{display:block;font-size:clamp(13px,1.03vw,16px);color:var(--sub);letter-spacing:.07em}
+.value{display:block;white-space:nowrap;font-size:clamp(22px,1.89vw,30px);font-weight:800;line-height:1.35;letter-spacing:.015em}
+.value span{font-size:.62em;margin:0 .25em;font-weight:600}
+.tools{gap:15px;flex-wrap:wrap}
+.play{background:var(--gold);color:#231e3a;height:49px;min-width:112px;padding:0 23px;border-radius:35px;gap:9px;font-size:17px;font-weight:900;box-shadow:0 4px 0 #dc9955,0 5px 28px #ffd2621c}
+.play:hover{background:#ffe398;transform:translateY(-2px)}
+.play:active{transform:translateY(3px);box-shadow:0 1px #dc9955}
+.play svg{width:19px;fill:currentColor;stroke:none}
+.speed{padding:4px;gap:2px}
+.speed button{font:bold 15px/1.25 Arial,sans-serif;color:var(--sub);height:38px;min-width:47px;border-radius:30px}
+.speed [aria-pressed=true]{background:#48537d;color:white;box-shadow:inset 0 0 0 1px #bbcaff24}
+.switch{gap:9px;font-size:15px;white-space:nowrap;font-weight:600;padding:8px 4px;border-radius:12px}
+.switch:before{content:"";width:36px;height:21px;background:radial-gradient(circle at 10.5px center,#fff 7px,transparent 8px),#495273;border-radius:20px}
+.switch[aria-checked=true]:before{background:radial-gradient(circle at 25px center,#1c374b 7px,transparent 8px),var(--ice)}
+.stage{position:relative;display:grid;place-items:center;min-width:0;isolation:isolate;grid-template-columns:100%}
+.stage:before{content:'';position:absolute;width:100%;height:116%;background:radial-gradient(ellipse,color-mix(in srgb,var(--tint) 17%,transparent),transparent 68%);z-index:-1}
+#globe{display:block;width:min(115%,82vh,810px);max-width:none;aspect-ratio:1.32;touch-action:none;cursor:grab;user-select:none;justify-self:center}
+#globe:active{cursor:grabbing}
+nav{display:grid;grid-template-columns:repeat(8,1fr);border-radius:32px;background:linear-gradient(112deg,#232b538c,#151f4285);border:1px solid #a0aff439;box-shadow:inset 0 1px #ffffff08,0 12px 36px #07092035;padding:clamp(10px,1.4vh,18px);gap:clamp(5px,.75vw,12px)}
+.planet{flex-direction:column;position:relative;border:1.7px solid transparent;border-radius:22px;font-size:clamp(15px,1.26vw,19px);letter-spacing:.06em;line-height:1.5;font-weight:700;gap:3px;padding:clamp(5px,1vh,12px) 0 clamp(7px,1.1vh,14px);min-width:0;color:#e8ebfe}
+.planet canvas{width:100%;max-width:clamp(91px,12.8vh,132px);aspect-ratio:1.22;transition:transform .2s}
+.planet:hover canvas{transform:translateY(-4px) rotate(-5deg)}
+.planet[aria-current=true]{color:var(--gold);border-color:var(--gold);background:linear-gradient(#ffdf7a1c,#ffd6640e);box-shadow:0 0 22px #ffcd6410,inset 0 0 20px #ffcd6410}
+.planet[aria-current=true]:before{content:"";position:absolute;top:-7px;width:11px;height:11px;background:var(--gold);border-radius:3px;transform:rotate(45deg)}
+#compare{flex:1;display:flex;flex-direction:column;justify-content:center;padding:20px 0}
+h2{font-size:clamp(25px,2.4vw,36px);font-weight:900}
+.overhead p,dialog p{color:var(--sub);margin-top:6px}
+
+#system{display:block;width:100%;height:clamp(390px,calc(100svh - 329px),850px);touch-action:pan-y}
+#compare{padding-bottom:0}
+#app.comparing{width:min(94%,1550px)}
+.comparing nav{background:#141d40b8;padding:7px;gap:4px;border-radius:21px}
+.comparing nav canvas,.comparing nav button:before{display:none}
+.comparing .planet{border:1px solid transparent;background:none;box-shadow:none;border-radius:14px;gap:0;padding:5px 0;color:var(--tone);font-size:16px}
+.comparing .planet:hover,.comparing .planet:focus-visible{background:#8395e21f}
+.planet small{display:none}
+.comparing .planet small{display:block;letter-spacing:0;font-size:13px;font-weight:500;color:var(--sub);line-height:1.6}
+#ratio{display:inline-flex;border-radius:28px;border:1px solid var(--edge);padding:2px 11px;color:var(--gold);background:#f3c66e11;font-size:14px;font-weight:700;gap:6px;align-items:center}
+#ratio[aria-pressed=true]{background:var(--gold);color:#172044}
+#ratio svg{width:16px}
+#scale{font-size:14px;margin-left:8px}
+#yearMark{white-space:nowrap}
+.overhead{padding-inline:1%}
+dialog{width:min(90%,484px);color:var(--milk);border:1px solid #adbfff55;background:#171e42;border-radius:26px;padding:30px;box-shadow:0 12px 100px #030a23;line-height:1.85}
+dialog::backdrop{background:#040823bb;backdrop-filter:blur(7px)}
+dialog h2{font-size:24px}
+dialog b{display:block;color:var(--gold);margin-top:16px}
+dialog a{color:var(--ice);margin-right:12px;font-size:14px}
+@media(min-width:901px) and (max-height:760px){
+ #app{padding:20px 0 24px}#solo{padding:12px 0}#globe{width:min(110%,83vh)}.stats{margin:19px 0 23px}#story{margin-top:19px;font-size:min(1.45vw,19px)}h1{font-size:min(4.6vw,9vh)}nav{padding:10px}.planet canvas{max-width:12.6vh}.planet{padding:4px 0 7px}.eyebrow{margin-bottom:9px}
+}
+@media(max-width:1100px){
+ #app{width:92%}.tools{gap:9px}.speed button{min-width:40px}.play{min-width:93px;padding:0 15px}.switch{font-size:14px}.stat{gap:9px}#story{max-width:96%}.planet{border-radius:17px}
+}
+@media(max-width:900px){
+ #app{max-width:700px;padding:20px 0}#solo{display:flex;flex-direction:column;justify-content:center;gap:0;padding:28px 0}.copy{display:contents}.eyebrow{order:0;margin-bottom:6px}.eyebrow:before{content:"";width:52px;height:2px;background:linear-gradient(90deg,transparent,currentColor)}.eyebrow svg{display:none}h1{order:1;font-size:clamp(37px,7vw,54px)}.stage{order:2;width:100%}#globe{width:min(100%,59vh,550px)}#story{order:3;text-align:center;max-width:26em;margin-top:0}.stats{order:4;margin:18px 0 22px}.tools{order:5;justify-content:center;gap:14px}nav{grid-template-columns:repeat(4,1fr);border-radius:24px;gap:9px}.planet canvas{max-width:90px}.planet{padding:3px 0 6px;gap:0}#system{height:clamp(465px,61svh,680px)}.overhead{flex-direction:column;gap:15px;text-align:center}
+}
+@media(max-width:560px){
+ #app{padding:14px 0 14px;width:93%}.brand{font-size:16px;gap:5px}.logo{width:32px}.issue{font-size:11px;gap:4px;padding:3px 6px;margin-left:1px}.actions{gap:6px}.round{width:34px;height:34px}.round .icon{width:18px}.wide{height:34px;font-size:13px;padding:0 10px;gap:5px}.wide svg{width:15px}#full{display:none}#solo{padding:19px 0 18px}h1{font-size:clamp(35px,10.1vw,49px)}.eyebrow{font-size:11px}.stage{margin:5px 0 2px}#globe{width:105%}#story{font-size:15px;line-height:1.75;width:94%;max-width:23em}.stats{margin:15px 0 18px;gap:20px}.value{font-size:21px}.tools{gap:9px}.play{font-size:15px;min-width:84px;gap:6px;padding:0 14px;height:40px}.speed{padding:3px}.speed button{height:33px;font-size:13px;min-width:36px}.switch{gap:5px;font-size:13px}.switch:before{zoom:.88}nav{gap:5px;padding:8px}.planet{font-size:14px;border-radius:14px}.planet canvas{max-width:69px}.planet[aria-current=true]:before{top:-5px;width:8px;height:8px}#system{height:clamp(410px,53svh,610px)}.overhead p{font-size:14px}dialog{padding:22px;font-size:15px}
+}
+@media(max-width:560px) and (max-height:880px){#globe{width:100%}.stats{margin:11px 0 14px}#solo{padding:16px 0 14px}.planet canvas{max-width:64px}}
+@media(max-width:365px){.wide svg{display:none}.tools{gap:5px}.speed button{min-width:32px}.switch{padding:6px 0}.play{min-width:69px;padding:0 10px}.stats{gap:10px}.stat+.stat{padding-left:10px}.stat>svg{width:26px}.brand{letter-spacing:0}}
+
+#globe{aspect-ratio:1.30;width:min(119%,80vh,845px)}
+.stats{gap:clamp(10px,1.1vw,19px)}
+.stat+.stat{padding-left:clamp(10px,1.1vw,19px)}
+.stat{gap:7px}
+.stat>svg{width:clamp(24px,2.15vw,35px)}
+.value{font-size:clamp(19px,1.63vw,26px)}
+@media(max-width:1200px){.stat>svg{display:none}.stats{gap:1.8vw}.stat+.stat{padding-left:1.8vw}}
+@media(max-width:900px){
+ #globe{width:min(100%,58vh,555px)}
+ .stats{gap:3vw}.stat+.stat{padding-left:3vw}
+ #app.comparing{max-width:760px}
+ .overhead{gap:9px}
+ .overhead .tools{order:0}
+ .overhead p{margin-top:4px}
+ .comparing .planet{font-size:14px}
+ .comparing .planet small{font-size:12px}
+ .comparing nav{padding:6px}
+}
+@media(max-width:560px){
+ #globe{width:105%}.stat small{font-size:12px}.stats{gap:12px}.stat+.stat{padding-left:12px}
+ .value{font-size:18px}#ratio,#scale{font-size:12px}#scale{display:block;margin:4px 0 0}
+ .overhead{gap:8px}#compare{padding-top:14px}.comparing .planet small{font-size:10.5px}
+}
+@media(max-width:365px){.value{font-size:16px}.stats{gap:8px}.stat+.stat{padding-left:8px}.comparing nav{gap:0}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+#tempo{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.copy #tempo{pointer-events:auto;margin-top:20px;color:var(--sub)}
+.copy #scale{margin:0}
+.copy #ratio{font-size:13px}
+#ratio[aria-pressed=true]{background:#ffdf801c;color:var(--gold);border-color:#ffdb786b}
+#comparison{display:grid;grid-template-columns:1.03fr 1fr;gap:2.5%;align-items:stretch;margin:14px 0 17px}
+.figure{position:relative;min-width:0;display:flex;flex-direction:column}
+.figure+.figure{border:1px solid var(--edge);background:linear-gradient(150deg,#202c5066,#10163566);border-radius:26px;padding:0 14px 10px}
+.fighead{padding:9px 12px 0;display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:44px}
+.fighead h3{font-size:17px;letter-spacing:.05em;margin:0;font-weight:800}
+.fighead small{font-size:13px;color:var(--sub)}
+#zoom{font-size:14px;gap:7px;color:var(--ice);border:1px solid #91eee746;border-radius:30px;padding:4px 12px}
+#zoom .icon{width:16px}
+#system,#sizes{display:block;width:100%;height:clamp(330px,calc(100svh - 405px),790px);touch-action:pan-y}
+#system{height:clamp(340px,calc(100svh - 395px),800px)}
+.orbit-caption{position:absolute;bottom:3px;left:8px;font-size:12px;color:var(--sub)}
+.comparing #scale{margin:0}
+@media(max-width:1120px){.overhead p#tempo{max-width:430px}.fighead h3{font-size:15px}.fighead small{font-size:12px}}
+@media(max-width:900px){
+ #tempo{justify-content:center}
+ .copy #tempo{order:6;margin-top:15px}
+ #comparison{grid-template-columns:1fr;gap:14px}
+ #system{height:clamp(335px,88vw,485px)}
+ #sizes{height:clamp(314px,72vw,440px)}
+ .figure+.figure{padding-inline:6px}
+ .fighead{padding:6px 8px 0}
+ .overhead p#tempo{max-width:none}
+}
+@media(max-width:560px){
+ #tempo{gap:6px}
+ #scale{display:inline}
+ #zoom,.copy #ratio,#scale{font-size:12px}
+ #ratio{padding:3px 8px}
+ .orbit-caption{font-size:10px;left:1px}
+ .fighead small{font-size:11px}
+ .figure+.figure{border-radius:18px}
+ #globe{width:min(97%,45svh)}
+ .copy #tempo{margin-top:11px}
+ #solo{padding:12px 0}
+}
+
+.scene-title,.view-toggle{display:flex;align-items:center}
+.scene-title{gap:20px}
+.view-toggle{border:1px solid var(--edge);border-radius:25px;padding:3px;gap:3px;background:#121b3990}
+.view-toggle button{font-size:14px;font-weight:700;padding:5px 14px;border-radius:22px;color:var(--sub)}
+.view-toggle button[aria-pressed=true]{background:#37476a;color:var(--milk)}
+body.panorama{background:#040616}
+.panorama #space{background:radial-gradient(ellipse at center,#070e25,#020410 82%);filter:saturate(.6)}
+.panorama .comparing nav{background:#121932d9}
+#overview{display:block;width:100%;height:clamp(325px,calc(100svh - 355px),855px);margin:6px 0 0;touch-action:pan-y}
+.au-fact{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;font-size:14px;color:var(--sub);text-align:center;margin:0 0 14px}
+.au-fact strong{color:var(--gold)}
+.au-fact .icon{color:var(--gold);width:18px}
+#comparison{margin-bottom:6px}
+@media(min-width:901px) and (max-width:1160px){.scene-title{gap:10px}.view-toggle button{padding:4px 9px;font-size:13px}}
+@media(max-width:900px){#overview{height:clamp(330px,77vw,590px);margin:0}#compare{justify-content:space-evenly}}
+@media(max-width:560px){
+ .scene-title{gap:9px;justify-content:center}.scene-title h2{font-size:20px}
+ .view-toggle button{padding:4px 7px;font-size:12px}
+ #overview{height:clamp(285px,87vw,435px)}
+ .au-fact{font-size:12px;gap:1px 6px}
+ .au-fact span{width:100%}
+}
+@media(max-width:360px){.scene-title{flex-direction:column;gap:6px}}
+</style>
+</head>
+<body>
+<canvas id="space" aria-hidden="true"></canvas>
+<div id="app">
+<header>
+  <div class="brand">
+   <svg class="logo" viewBox="0 0 56 50" aria-hidden="true"><g transform="rotate(-26 26 26)">
+    <circle cx="26" cy="26" r="16" fill="#ffdb78"/><path d="M10 21C-20 26 3 37 39 30Q68 24 42 21" fill="none" stroke="#ffdc7b" stroke-width="3" stroke-linecap="round"/>
+    <path d="M10 29Q26 34 42 29" fill="none" stroke="#101638" stroke-width="2.2"/><path d="M20 21v2m11-2v2m-7 2q2 2 4 0" stroke="#171b39" stroke-width="2.2" fill="none" stroke-linecap="round"/></g>
+    <path d="M45 0q1 7 7 7-6 1-7 7-1-6-7-7 6 0 7-7M11 4q.5 5 5 5-4 0-5 5-1-5-5-5 4 0 5-5" fill="#fff1ae"/>
+   </svg>宇宙冷知識<span class="issue"><b>25</b> / 240</span>
+  </div>
+  <div class="actions">
+    <button id="mode" class="wide"><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg><span>八星比較</span></button>
+    <button class="round" id="info" aria-label="動畫說明" title="動畫說明"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.4" stroke-width="2.4"/></svg></button>
+    <button class="round" id="full" aria-label="全螢幕" title="全螢幕"><svg class="icon" viewBox="0 0 24 24"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m8 0h4v-4"/></svg></button>
+  </div>
+</header>
+<main>
+<section id="solo" aria-label="行星自轉動畫">
+ <div class="copy">
+  <div class="eyebrow"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 0Q11 9 20 10Q11 11 10 20Q9 11 0 10Q9 9 10 0"/></svg><span id="english"></span></div>
+  <h1 aria-live="polite"><span id="name"></span><span id="verb"><span></span><svg viewBox="0 0 44 46" fill="currentColor" aria-hidden="true"><path d="M4 25Q6-1 13 3Q20 7 4 25M13 31Q33 5 38 14Q42 20 13 31M19 38Q43 30 42 38Q41 44 19 38"/></svg></span></h1>
+  <p id="story"></p>
+  <div class="stats">
+   <div class="stat"><svg class="icon" viewBox="0 0 42 42"><g transform="rotate(30 21 21)"><circle cx="21" cy="21" r="13.7"/><path d="M21 2v38" stroke-dasharray="4 4"/><ellipse cx="21" cy="21" rx="17.5" ry="4.5"/><path d="m17 6 4-4 4 4"/></g></svg>
+    <div><small>自轉軸傾角</small><b class="value" id="deg"></b></div></div>
+   <div class="stat"><svg class="icon" viewBox="0 0 42 42"><circle cx="21" cy="21" r="12"/><path d="M21 13v8l5 3M7 12a17 17 0 1 0 10-7L9 8m1-6L8 9l7 1"/></svg>
+    <div><small>自轉一圈</small><b class="value" id="period"></b></div></div>
+   <div class="stat"><svg class="icon" viewBox="0 0 42 42" style="color:var(--gold)"><circle cx="21" cy="21" r="6"/><g transform="rotate(-30 21 21)"><ellipse cx="21" cy="21" rx="20" ry="11"/><circle cx="35" cy="13" r="3.8" fill="#161e40"/></g></svg>
+    <div><small>公轉一圈</small><b class="value" id="yearMark"></b></div></div>
+  </div>
+  <div class="tools">
+    <button class="play" id="play"><svg class="icon" viewBox="0 0 20 20"><path/></svg><span></span></button>
+    <div class="speed" role="group" aria-label="動畫速度"><button data-rate="0.5" aria-pressed="false">0.5×</button><button data-rate="1" aria-pressed="true">1×</button><button data-rate="2" aria-pressed="false">2×</button></div>
+    <button class="switch" id="axis" role="switch" aria-checked="true">自轉軸</button>
+  </div>
+ </div>
+ <div class="stage"><canvas id="globe" width="990" height="750" tabindex="0"></canvas></div>
+</section>
+<section id="compare" hidden>
+ <div class="overhead"><div><div class="scene-title"><h2>八大行星一起轉</h2>
+   <div class="view-toggle" role="group" aria-label="比較視角"><button data-scene="orbit" aria-pressed="true">公轉全景</button><button data-scene="scale" aria-pressed="false">真實比例</button></div></div>
+  <p id="tempo"><button id="ratio" aria-pressed="true" title="切換示意速度與週期比例"><svg class="icon" viewBox="0 0 24 24"><path d="M3 8h17l-4-4M21 16H4l4 4"/></svg><span>週期比例</span></button><span id="scale"></span></p>
+ </div></div>
+ <canvas id="overview" aria-label="從斜上方觀看八顆行星沿各自的軌道繞太陽自轉及公轉，星球大小及間距為示意。"></canvas>
+ <div id="comparison" hidden>
+  <div class="figure">
+   <div class="fighead"><h3>公轉軌道</h3><button id="zoom" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6"/><path id="plus" d="M10 7v6"/></svg><span>放大內行星</span></button></div>
+   <canvas id="system" aria-label="八大行星繞太陽公轉，俯視黃道面。光點為位置標記。"></canvas>
+   <div class="orbit-caption">光點標示位置</div>
+  </div>
+  <div class="figure">
+   <div class="fighead"><h3>球體大小</h3><small>同比例放大 · 直徑（公里）</small></div>
+   <canvas id="sizes" aria-label="按平均直徑同比例放大的自轉動畫。點選行星可單獨觀察。"></canvas>
+  </div>
+ </div>
+ <p class="au-fact"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="3.5"/><path d="M11 12h4"/><circle cx="20" cy="12" r="2"/></svg><strong>1 天文單位（AU）＝ 149,597,870.7 公里</strong><span>約等於地球到太陽的平均距離</span></p>
+</section>
+</main>
+<nav aria-label="選擇行星"></nav>
+</div>
+<dialog id="help">
+ <div class="row" style="justify-content:space-between"><h2>怎麼看自轉？</h2><button class="round" id="close" aria-label="關閉"><svg class="icon" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+ <b>跟著笑臉看自轉</b><p>眼睛和嘴巴會跟著球面轉到背面。黃色虛線是自轉軸，手腳隨球面一起轉。自轉越快，四肢越貼近自轉軸，分別向兩極伸直。單顆觀察時，沿著白箭頭拖曳能轉動星球，左右鍵可換星球。</p>
+ <b>三分鐘繞一圈</b><p>預設使用「週期比例」。在 1× 下，海王星公轉一圈要 180 秒，地球約 1.09 秒。自轉另用一把時鐘，每秒播放 3 小時。按「週期比例」可改用較容易追蹤的「示意速度」。</p>
+ <b>兩種視角</b><p>「公轉全景」從斜上方看八顆行星繞太陽運行。為了看清動作，全景放大了星球、調整了軌道間距。</p><p>「真實比例」從黃道面上方看，行星與軌道共用同一比例尺。光點標示星體的位置。1 AU 約為地球到太陽的平均距離，起始位置為示意。球體圖另外放大，保留行星間的平均直徑比例。按「放大內行星」能同時放大兩張圖。</p>
+ <p>單顆模式放大了太陽和行星，方便觀察表情與四肢。</p>
+ <b>太陽離我們有多遠？</b><p>1 天文單位（AU）定義為 149,597,870.7 公里，約等於地球到太陽的平均距離。光走完這段距離大約需要 8 分 19 秒。</p>
+ <b>天文資料</b><p>自轉一圈指恆星自轉週期。傾角由軌道平面的法線量起。天數、年數皆以地球為單位，數字取近似值。</p>
+ <a href="https://ssd.jpl.nasa.gov/astro_par.html" target="_blank" rel="noopener">JPL 天文單位 ↗</a>
+ <a href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/" target="_blank" rel="noopener">NASA 行星資料表 ↗</a><a href="https://ssd.jpl.nasa.gov/planets/phys_par.html" target="_blank" rel="noopener">JPL 公轉週期 ↗</a><a href="https://ssd.jpl.nasa.gov/planets/approx_pos.html" target="_blank" rel="noopener">軌道參數 ↗</a><a href="https://science.nasa.gov/missions/hubble/hubble-helps-determine-uranus-rotation-rate-with-unprecedented-precision/" target="_blank" rel="noopener">哈伯觀測 ↗</a>
+</dialog>
+<script>
+'use strict';
+const $=s=>document.querySelector(s), TAU=2*Math.PI, rad=Math.PI/180;
+// Periods in Earth days and schematic starting longitudes (not ephemerides).
+const days=[.2408467,.61519726,1.0000174,1.8808476,11.862615,29.447498,84.016846,164.79132].map(y=>365.25*y);
+const years=['88天','225天','365.3天','687天','11.9年','29.5年','84年','164.8年'];
+const start=[158,-34,58,-129,99,-132,9,187];
+const eccentricity=[.205636,.006777,.016711,.093394,.048386,.053862,.047257,.008590];
+const AU=149597870.7,NEPTUNE_SECONDS=180;
+const semiMajor=[.38709927,.72333566,1.00000261,1.52371034,5.202887,9.53667594,19.18916464,30.06992276];
+const meanRadius=[2439.4,6051.8,6371.0084,3389.5,69911,58232,25362,24622];
+// JPL approximate J2000 elements. Project the orbital basis onto the ecliptic.
+const elements=[
+ [7.00498,77.4578,48.3308],[3.39468,131.60247,76.67984],[-.000015,102.93768,0],
+ [1.84969,-23.94363,49.55954],[1.3044,14.72848,100.47391],[2.48599,92.59888,113.66242],
+ [.77264,170.95428,74.01693],[1.77004,44.96476,131.78423]
+].map(([inc,peri,node])=>{
+ const n=node*rad,w=(peri-node)*rad,ci=Math.cos(inc*rad);
+ const cn=Math.cos(n),sn=Math.sin(n),cw=Math.cos(w),sw=Math.sin(w);
+ return [cn*cw-sn*sw*ci,-sn*cw-cn*sw*ci,cn*sw+sn*cw*ci,-sn*sw+cn*cw*ci]
+});
+const planets=[
+ ['水星','Mercury','慢慢轉',.034,1407.6,'58.6天','#ddd4ef','水星繞太陽跑得很快，自己卻轉得好慢。它繞太陽跑完 <strong>2 圈</strong>，才剛好自轉了 3 圈。'],
+ ['金星','Venus','倒著轉',177.36,5832.5,'243天','#ffcd82','如果能從金星地表看到太陽，你會看見它從<strong>西邊升起</strong>！因為金星自轉的方向和地球相反。'],
+ ['地球','Earth','斜著轉',23.44,23.9345,'23小時56分','#87d9ff','地球歪著身子繞太陽跑，南北半球輪流得到更多陽光。這就是我們有<strong>四季</strong>的原因。'],
+ ['火星','Mars','慢一點',25.19,24.623,'24小時37分','#ffac92','火星和地球歪得差不多，轉速也很接近。每自轉一圈，火星比地球多花約 <strong>41 分鐘</strong>。'],
+ ['木星','Jupiter','轉最快',3.13,9.925,'9小時56分','#ffbd91','別看木星個頭最大，它可是八大行星的<strong>自轉冠軍</strong>。地球轉一圈的時間，木星已經轉了兩圈多！'],
+ ['土星','Saturn','戴光環',26.73,10.656,'10小時39分','#ffdf96','土星斜著身體轉，美麗的環也跟著傾斜。看著<strong>光環</strong>的方向，就能猜到土星的赤道在哪裡。'],
+ ['天王星','Uranus','躺著滾',97.77,17+14/60+52/3600,'17小時15分','#8af1ed','天王星的自轉軸傾斜了近 <strong>98°</strong>，<br>幾乎與軌道平面平行。它繞太陽公轉時，<br>就像一顆側躺著滾動的球！'],
+ ['海王星','Neptune','轉得快',28.32,16.11,'16小時7分','#a1baff','海王星離太陽最遠，繞太陽一圈要花約 <strong>165 年</strong>。但它自轉起來很俐落，轉一圈只要約 16 小時！']
+].map(([name,en,verb,tilt,hours,period,tint,story],i)=>({i,name,en,verb,tilt,hours,period,tint,story,a:tilt*rad,phase:0,orbit:start[i]/360,days:days[i],year:years[i]}));
+function random(seed){return ()=>((seed=Math.imul(1664525,seed)+1013904223>>>0)/4294967296)}
+function surface(w,h){const c=document.createElement('canvas');c.width=w;c.height=h;return c}
+function disc(c,x,y,r,col,h=r){
+ c.fillStyle=col;c.beginPath();c.ellipse(x,y,r,h,0,0,TAU);c.fill()
+}
+function stroke(c,d,color,width,dash=[]){
+ c.strokeStyle=color;c.lineWidth=width;c.lineCap=c.lineJoin='round';c.setLineDash(dash);c.stroke(new Path2D(d));c.setLineDash([])
+}
+function fill(c,d,color){c.fillStyle=color;c.fill(new Path2D(d))}
+function star(c,x,y,r,col){
+ c.save();c.translate(x,y);c.scale(r,r);fill(c,'M0 -1 Q.09 -.1 .78 0 Q.09 .1 0 1 Q-.09 .1 -.78 0 Q-.09 -.1 0 -1',col);c.restore()
+}
+function glow(c,x,y,r,col){
+ let g=c.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,col);g.addColorStop(1,col.slice(0,7)+'00');disc(c,x,y,r,g)
+}
+function sky(){
+ const cv=$('#space'),w=innerWidth,h=innerHeight,scale=Math.min(2,devicePixelRatio),c=cv.getContext('2d'),rnd=random(240);
+ cv.width=w*scale;cv.height=h*scale;cv.style.width=w+'px';cv.style.height=h+'px';c.scale(scale,scale);
+ // Clusters of faint stardust along two broad, wandering arcs.
+ for(let j=0;j<2;j++){
+   for(let i=0;i<92;i++){
+    const t=rnd(),x=t*w,y=h*(j-.13+.26*Math.cos(t*5+j*2)+(rnd()-.5)*.23);
+    glow(c,x,y,(.04+.16*rnd())*w,j?'#8253d008':'#536be708')
+   }
+   for(let i=0;i<w*3;i++){
+    const t=rnd(),y=h*(j-.13+.26*Math.cos(t*5+j*2)+(rnd()+rnd()+rnd()-1.5)*.27);
+    disc(c,t*w,y,.18+rnd()*.72,'#c5baff33')
+   }
+ }
+ for(let i=0;i<w*h/2050;i++){
+   let x=rnd()*w,y=rnd()*h,r=.24+1.38*rnd()**4;
+   c.globalAlpha=.25+rnd()*.65;
+   if(r>1.3)glow(c,x,y,r*5,'#829eff5a');
+   disc(c,x,y,r,['#fff4ca','#c3d4ff','#989feb','#fff'][i%4])
+ }
+ c.globalAlpha=1;
+ const points=[[.034,.28,7],[.35,.14,6],[.448,.22,10],[.524,.135,5],[.966,.32,11],[.884,.72,8],[.067,.7,7],[.394,.79,5],[.522,.655,9],[.84,.12,4],[.96,.85,5],[.2,.95,6],[.745,.94,8]];
+ for(let [i,[x,y,r]] of points.entries()){
+   if(w<=900&&y>.45&&x>.09&&x<.93)continue;
+   glow(c,x*w,y*h,r*2.5,'#8baaff38');star(c,x*w,y*h,r,i%2?'#acbbff':'#ffe295')
+ }
+ if(w>800){
+   for(let [x,y,len] of [[.48,.18,97],[.97,.54,80],[.04,.59,54]]){
+    c.save();c.translate(w*x,h*y);c.rotate(-.51);
+    let g=c.createLinearGradient(0,0,len,0);g.addColorStop(0,'#bdd4ffaa');g.addColorStop(1,'#a3b3ff00');
+    fill(c,'M0 -1.2L'+len+' 0L0 1.2Z',g);disc(c,0,0,1.8,'#d9e2fd');glow(c,0,0,9,'#6ba6ff66');c.restore()
+   }
+ }
+}
+// A seamless longitude/latitude map for each sphere. No remote textures.
+const W=1024,H=512;
+function makeMap(i,closed){
+ const map=surface(W,H),c=map.getContext('2d'),rnd=random(83+i*37);
+ const palette=[
+ ['#c5bac1','#efdecf','#998f9c','#ab9d9f'],
+ ['#ffb451','#ffdf87','#ee7944','#ffca62'],
+ ['#55bfff','#94e7ff','#358aec','#3a9af0'],
+ ['#ff8059','#ffb371','#dd5141','#fc9c69'],
+ ['#f9c999','#fff0c5','#cc7351','#f4ab78'],
+ ['#fadd8e','#fff2b4','#dd965a','#ffc366'],
+ ['#61e0e1','#b0fff1','#2eb9d0','#7defdf'],
+ ['#577dee','#99c8ff','#3754ce','#6b9aff']
+ ][i];
+ c.fillStyle=palette[0];c.fillRect(0,0,W,H);
+ // Latitudinal bands with periodic, gently meandering edges.
+ function band(y,s,col,alpha,ampl,off){
+   c.beginPath();
+   for(let side=0;side<2;side++)for(let j=0;j<=256;j++){
+     const x=side?W-j*4:j*4,t=x*TAU/W;
+     const wy=ampl*(Math.sin(2*t+off)+.34*Math.sin(5*t+off*5)+.17*Math.sin(11*t+off)+.05*Math.sin(17*t+off*4));
+     c.lineTo(x,y+wy+side*s*(1+.21*Math.sin(3*t+off)))
+   }
+   c.globalAlpha=alpha;c.fillStyle=col;c.fill();c.globalAlpha=1
+ }
+ if(i===4||i===5){
+   for(let y=-20,j=0;y<530;j++){
+     const s=10+rnd()*32;band(y,s+7,palette[[0,1,3,2,3,1][j%6]],i===4?.92:.55,4,y*.03);y+=s
+   }
+ }
+ if(i===6){
+   for(const [y,s,k] of [[0,132,1],[108,32,3],[150,15,1],[176,37,2],[236,18,3],[274,6,1],[309,51,1],[373,22,2],[425,110,3]]){
+     band(y,s,palette[k],.48,6,y*.02)
+   }
+ }
+ if(i!==0)for(let n=0;n<110;n++){
+   let y=rnd()*H;band(y,1+rnd()**4*35,palette[1+Math.floor(rnd()*3)],.05+rnd()*(i===2?.07:.25),i===1?16:i===3?27:6,y*.025)
+ }
+ // Repeat features crossing the map seam.
+ function patch(x,y,rx,ry,col,rot=0){
+   for(let q=-1;q<2;q++){
+     c.save();c.translate(x+q*W,y);c.rotate(rot);disc(c,0,0,rx,col,ry);c.restore()
+   }
+ }
+ if(i===0||i===3)for(let j=0;j<96;j++){
+   const x=rnd()*W,y=rnd()*H,r=2+rnd()**3*29;
+   c.globalAlpha=i===0?.56:.23;
+   patch(x,y,r,r*.85,palette[1]);patch(x,y-2,r,r*.85,palette[2]);patch(x+1,y,r*.82,r*.68,palette[3])
+ }
+ c.globalAlpha=1;
+ if(i===2){
+   const land='M20 133l36 -37 70 -33 95 28 14 28 -42 18 -9 20 -30 9 -14 31 -36 13 -14 25 24 19 51 8 48 29 -32 28 -9 31 -32 19 -23 55 -14 -22 18 -64 -26 -36 1 -34 -28 -39 -31 -25z M230 67l90 -29 14 37 -53 44z M364 182l41 -18 70 24 39 56 37 5 -48 53 -17 46 -41 41 -28 -36 4 -37 -29 -42 -51 -9 -19 -37z M368 160l27 -28 25 5 -5 -35 59 -33 16 21 70 -28 102 14 46 -19 148 52 -56 17 -41 43 -28 -9 -10 41 -45 27 -29 -39 -27 22 -36 59 -27 -54 -41 -18 16 34 -25 6 -42 -56 -37 -40 -36 15 -16 -22 -22 14z M713 323l55 -27 52 23 16 33 -27 26 -31 -20 -64 11z M639 255l74 25 -44 6z M772 219l24 -33 -15 39z';
+   stroke(c,land,'#b3f2b0',7);fill(c,land,'#62ce89');c.save();c.clip(new Path2D(land));
+   for(let j=0;j<72;j++)patch(rnd()*W,rnd()*H,20+rnd()*60,12+rnd()*31,j%3?'#bbe77283':'#29ab858c');
+   c.restore();band(-52,107,'#f4ffff',.94,15,0);band(444,110,'#e0ffff',.9,12,8)
+ }
+ if(i===3)band(-20,84,'#fff0d1',.93,7,1);
+ if(i===4||i===7){
+   for(let k=0;k<7;k++)patch(621,316,60-k*6,28-k*3,(i===4?['#fff1bf','#e67a54','#c85438']:['#afceff','#3845ad','#303398'])[Math.min(2,k%4)],-.08)
+ }
+  if(i===6){
+   for(let j=0;j<16;j++){
+     const x=rnd()*W,y=90+rnd()*338,r=8+rnd()*18;
+     patch(x,y,r*1.6,r*.41,'#238dbe41',-.09);
+     patch(x+2,y-2,r*1.29,r*.32,'#e0fff8a3',-.09);
+     patch(x-r*.25,y-4,r*.84,r*.33,'#f4fff7b0',-.1)
+   }
+ }
+ for(let j=0;j<(i===0?0:210);j++){
+   const x=rnd()*W,y=rnd()*H,rx=2+35*rnd()**3,ry=1+rx*rnd()*.21;
+   c.globalAlpha=.14+rnd()*.6;
+   patch(x,y,rx,ry,i===2?'#f6ffff':j%3?palette[1]:palette[2],(rnd()-.5)*.34)
+ }
+ c.globalAlpha=1;
+ // Paint the expression at a fixed longitude on the same surface as the clouds.
+ c.translate(W/2,H/2);c.scale(W/TAU/100*1.18,H/Math.PI/100*1.18);
+ face(c,planets[i],closed);
+ return new Uint32Array(c.getImageData(0,0,W,H).data.buffer)
+}
+// Project the visible hemisphere orthographically. Each pixel keeps its
+// latitude and longitude index, so rotation changes longitude alone.
+const meshes=new Map();
+function mesh(size){
+ if(meshes.has(size))return meshes.get(size);
+ const ball=surface(size,size),ctx=ball.getContext('2d'),frame=ctx.createImageData(size,size),pixels=new Uint32Array(frame.data.buffer);
+ const shader=surface(size,size),sc=shader.getContext('2d'),lighting=sc.createImageData(size,size),d=lighting.data,rnd=random(414);
+ const coord=new Int32Array(pixels.length),r=size/2;
+ for(let y=0,k=0;y<size;y++){
+   const v=(y+.5-r)/r,lat=Math.min(H-1,Math.floor(H*(.5+Math.asin(v)/Math.PI)));
+   for(let x=0;x<size;x++,k++){
+     const u=(x+.5-r)/r,z2=1-u*u-v*v;
+     if(z2<0){coord[k]=-1;continue}
+     const z=Math.sqrt(z2);
+     coord[k]=lat*W+Math.floor(W*(.5+Math.atan2(u,z)/TAU));
+     const dot=-.52*u-.66*v+.54*z,edge=Math.pow(1-z,3);
+     const light=.37*dot+.15*z-.14+(rnd()+rnd()-1)*.13;
+     const tint=light>0?[255,255,229]:[11,27,94],a=Math.abs(light);
+     const rim=edge*.76,opacity=a+rim*(1-a);
+     for(let j=0;j<3;j++)d[k*4+j]=(tint[j]*a*(1-rim)+[194,248,255][j]*rim)/opacity;
+     d[k*4+3]=255*opacity
+   }
+ }
+ sc.putImageData(lighting,0,0);
+ if(meshes.size>=5)meshes.delete([...meshes.keys()].find(n=>n>300));
+ const m={ball,ctx,frame,pixels,coord,shader};meshes.set(size,m);return m
+}
+function sphere(c,p,size,closed){
+ const key=closed?"blinkMap":"map";
+ const {ball,ctx,frame,pixels,coord,shader}=mesh(size),map=p[key]||(p[key]=makeMap(p.i,closed)),delta=Math.round(p.phase*W)&(W-1);
+ for(let j=0;j<pixels.length;j++){
+   const idx=coord[j];if(idx>=0)pixels[j]=map[(idx&-W)|((idx-delta)&(W-1))]
+ }
+ ctx.putImageData(frame,0,0);
+ c.save();c.beginPath();c.arc(0,0,100,0,TAU);c.clip();
+ c.save();c.rotate(p.a);c.drawImage(ball,-100.2,-100.2,200.4,200.4);c.restore();
+ c.drawImage(shader,-100,-100,200,200);
+ stroke(c,'M-88 -23Q-81 -57 -50 -74','#fffde29c',4.4);
+ disc(c,-42,-79,3.3,'#fffde2ae',2.4);disc(c,-32,-83,1.5,'#fffde290');
+ c.restore();
+}
+const ink='#201937';
+function glove(c,mini){
+ const mitten='M-8 6 C-10 0 -21 -6 -16 -10 Q-13 -13 -8 -8 C-10 -23 -4 -24 -2 -19 Q0 -28 5 -22 L6 -13 C11 -22 16 -16 12 -6 Q11 1 6 6 Z';
+ fill(c,mitten,'#fff9e9');stroke(c,mitten,ink,mini?3.6:2.6);
+ stroke(c,'M-2 -19L-1 -13 M6 -13L5 -10 M-8 -8Q-4 -5 -5 -2',ink,1.5);
+ const cuff='M-8 4Q0 2 8 5Q10 10 6 11L-8 11Q-11 8 -8 4Z';
+ fill(c,cuff,'#fff2da');stroke(c,cuff,ink,2.2)
+}
+function shoe(c,mini){
+ const boot='M-9 -8 Q0 -12 9 -8 L10 -2 Q28 -2 25 11 Q9 16 -10 12 Q-13 7 -9 -8Z';
+ fill(c,boot,'#ffad52');stroke(c,boot,ink,mini?3.8:2.5);
+ fill(c,'M-9 6Q8 9 24 6L24 10Q8 14 -9 11Z','#fff9eb');
+ stroke(c,'M10 0L12 3 M15 0L17 3','#fffff0',1.8)
+}
+// Each endpoint has a distance from the spin axis and a longitude.
+// Draw the far limbs first so the globe hides their attachment points.
+function energy(p){
+ // A fixed angular speed produces a fixed pose in the rotating frame.
+ return 1-Math.exp(-4.7*speed/spinPeriod(p))
+}
+function limbPose(p,hand,side,thumb=false){
+ const alignment=thumb?0:energy(p);
+ const pole=hand?-1:1,angle=p.phase*TAU+side*Math.PI/2;
+ const lateral=Math.sin(angle),depth=Math.cos(angle);
+ // As spin increases, both the attachment and tip converge on the same pole.
+ const root=(hand?68:49)*(1-alignment)+24*alignment;
+ const tip=(hand?121:87)*(1-alignment)+25*alignment;
+ const height=(hand?104:125)*(1-alignment)+176*alignment;
+ const sx=root*lateral,sy=pole*Math.sqrt(10000-root*root);
+ const ex=tip*lateral,ey=pole*height;
+ const bend=(1-alignment)*(hand?13:7);
+ return {sx,sy,ex,ey,mx:(sx+ex)/2+bend*lateral,my:(sy+ey)/2-pole*bend*.4,
+         depth,lateral,tilt:Math.atan2(ex-sx,Math.abs(ey-sy))*(hand?.72:-.4)}
+}
+function limbs(c,p,mini,front,thumb){
+ c.save();c.rotate(p.a);
+ for(const hand of [true,false])for(const side of [-1,1]){
+   const {sx,sy,ex,ey,mx,my,depth,lateral,tilt}=limbPose(p,hand,side,thumb);
+   if((depth>0)!==front)continue;
+   const path='M'+sx+' '+sy+' Q'+mx+' '+my+' '+ex+' '+ey;
+   const weight=mini?7.7:5.1;
+   stroke(c,path,'#fff6eacc',weight+(mini?3.1:2.2));stroke(c,path,ink,weight);
+   c.save();c.translate(ex,ey);c.rotate(tilt);
+   const scale=(mini?1.16:1.06)*(1+.09*depth);
+   // A continuous profile as the fingers or toes pass across the line of sight.
+   const profile=.5+.5*Math.max(-1,Math.min(1,lateral*4));
+   for(const dir of [-1,1]){
+     const alpha=dir===1?profile:1-profile;
+     if(alpha===0)continue;
+     c.save();c.globalAlpha*=alpha;
+     c.scale(dir*scale*(.66+.34*Math.abs(lateral)),scale);
+     if(hand)glove(c,mini);else shoe(c,mini);
+     c.restore()
+   }
+   c.restore()
+ }
+ c.restore()
+}
+function face(c,p,closed){c.save(); for(const side of [-1,1]){
+  c.save();c.scale(side,1);
+  const blush=c.createRadialGradient(43,11,2,43,11,15);
+  blush.addColorStop(0,'#ff859b');blush.addColorStop(1,'#ff829400');
+  c.save();c.translate(0,4);c.scale(1,.68);disc(c,43,11,16,blush);c.restore();
+  disc(c,43,11,11,'#ff8e9bb0',5.7);
+  stroke(c,'M38 11l2 -3M43 12l2 -3M48 12l2 -3','#ffd1b6',1.25);
+  c.translate(31,-5);
+  if(p.i===1||p.i===5||(side===1&&p.i===3)||closed){
+   stroke(c,'M-8 0 Q0 -13 8 0',ink,4.5)
+  }else{
+   
+   disc(c,0,0,8.8,ink,12.6);
+   disc(c,-side*2.6,-4.9,3.25,'#fffef9',3.6);
+   disc(c,side*3,4,1.5,'#fffdeb');
+  }
+  if(p.i!==5)stroke(c,'M-6 -20Q-2 -24 4 -21',ink,2.25);
+  c.restore()
+ }
+ c.translate(0,8);
+ if(p.i===0||p.i===7){stroke(c,'M-11 0Q0 17 11 0',ink,4.8)}
+ else if(p.i===4||p.i===5){stroke(c,'M-10 1Q0 14 10 1',ink,4)}
+ else{
+   
+   const mouth='M-13 0 Q0 3 13 0 C16 0 12 19 0 19 C-11 19 -16 0 -13 0Z';
+   fill(c,mouth,ink);c.save();c.clip(new Path2D(mouth));disc(c,2,17,11,'#ff8291',7);c.restore();
+   stroke(c,mouth,ink,2.7)
+ }
+ c.restore()
+}
+function rings(c,p,front,mini){
+ if(p.i!==6&&p.i!==5)return;
+ c.save();c.rotate(p.a);
+ const uranus=p.i===6;
+ const bands=uranus?[[128,.85,'#b9f9ff96'],[135,1.8,'#c7fbffe6'],[139,.55,'#99d7ff99']]:
+ [[120,5,'#eea569'],[130,12,'#ffe8a3'],[140,5,'#ffba67'],[148,7,'#fce4a4'],[157,2,'#fff1c3']];
+ if(!front)c.globalAlpha=.66;
+ for(let [r,w,color] of bands){
+   c.beginPath();c.ellipse(0,0,r,r*(uranus?.47:.42),0,front?0:Math.PI,front?Math.PI:TAU);
+   c.strokeStyle=color;c.lineWidth=mini&&uranus?w*2.2:w;c.stroke()
+ }
+ if(front&&uranus&&!mini){
+   for(const t of [.41,1.11,2.4]){
+     let x=135*Math.cos(t),y=63.45*Math.sin(t);
+     glow(c,x,y,12,'#ffffffa3');star(c,x,y,5,'#ffffff')
+   }
+ }
+ c.restore()
+}
+function drawPlanet(c,p,t,x,y,r,kind){
+ const thumb=kind==='thumb',mini=kind!=='big';
+ c.save();c.translate(x,y);c.scale(r/100,r/100);
+ glow(c,0,0,170,p.tint+'35');
+ if(!thumb&&(kind==='orbit'?overviewAxes:showAxis)){
+   c.save();c.rotate(p.a);
+   stroke(c,'M0 -175V175','#ffdc76',mini?5:2.6,mini?[10,10]:[6,6]);
+   for(let s of [-1,1]){
+     glow(c,0,s*175,14,'#ffde7888');disc(c,0,s*175,mini?7:4,'#ffe78e')
+   }
+   c.restore()
+ }
+ rings(c,p,false,mini);
+ limbs(c,p,mini,false,thumb);
+ const blink=!thumb&&Math.cos((t+p.i*.52+.43)*1.55)>.996;
+ sphere(c,p,thumb||r<28?144:r<60?256:440,blink);
+ limbs(c,p,mini,true,thumb);
+ rings(c,p,true,mini);
+ if(!mini){
+   c.save();c.rotate(p.a);
+   const arr='M-64 -50 Q-7 -74 65 -50 M50 -43 L65 -50 L58 -65';
+   stroke(c,arr,'#13234b77',7);stroke(c,arr,'#fffdf0',3.7);
+   c.restore()
+ }
+ c.restore()
+}
+function sun(c,x,y,r,t){
+ c.save();c.translate(x,y);c.scale(r/100,r/100);
+ glow(c,0,0,310,'#fc803968');glow(c,0,0,176,'#ffc84498');
+ c.save();c.rotate(t*.085);
+ for(let i=0;i<16;i++){
+   c.rotate(TAU/16);
+   const n=119+(i%2)*10+4*Math.sin(t*2.4+i);
+   fill(c,'M-20 -92 Q-16 -105 -5 -'+n+' Q0 -'+(n+6)+' 5 -'+n+' Q15 -104 20 -92Z',i%2?'#ffb83b':'#ff962d')
+ }
+ c.restore();
+ const g=c.createRadialGradient(-28,-38,5,0,0,102);
+ g.addColorStop(0,'#fff5a4');g.addColorStop(.65,'#ffda55');g.addColorStop(.94,'#ffb439');g.addColorStop(1,'#ffec84');
+ disc(c,0,0,100,g);
+ stroke(c,'M-79 -24 Q-72 -54 -44 -70','#fff7bc',8);
+ disc(c,-31,-77,4.8,'#fff7bc');
+ for(const side of [-1,1]){
+   c.save();c.scale(side,1);
+   disc(c,48,14,16,'#ff8669',9);
+   stroke(c,'M22 0Q31 -20 42 0',ink,6);
+   stroke(c,'M43 15l3 -4M50 15l3 -4','#ffc5a0',2.3);
+   c.restore()
+ }
+ fill(c,'M-15 10Q0 15 15 10Q12 31 0 31Q-12 31 -15 10Z',ink);
+ disc(c,0,25,8,'#ff8886',4);c.restore()
+}
+function trajectory(c,p,rx,ry,single,focus,maxOffset=Infinity){
+ // Kepler's equation, with a common orientation for easy comparison.
+ const mean=-p.orbit*TAU,e=eccentricity[p.i],accent=single||focus;
+ let a=mean;
+ for(let j=0;j<4;j++)a-=(a-e*Math.sin(a)-mean)/(1-e*Math.cos(a));
+ const offset=Math.min(rx*e,maxOffset);
+ ry*=Math.sqrt(1-e*e);
+ c.save();c.translate(-offset,0);c.lineCap='round';
+ c.beginPath();c.ellipse(0,0,rx,ry,0,0,TAU);
+ c.lineWidth=single?1.8:focus?1.7:1;
+ c.strokeStyle=accent?p.tint+'a8':'#bccbf854';c.stroke();
+ // Fade the wake clockwise behind the moving planet.
+ const span=single?2.32:1.05;
+ for(let j=0;j<48;j++){
+   const k=1-j/48;
+   c.beginPath();c.ellipse(0,0,rx,ry,0,a+span*j/48,a+span*(j+1)/48);
+   c.strokeStyle=p.tint;c.lineWidth=(single?5:3)*k+.4;c.globalAlpha=k*(accent?.95:.74);c.stroke()
+ }
+ c.globalAlpha=1;
+ if(single){
+   for(const angle of [a+1.5,a-1.45]){
+     c.save();c.translate(rx*Math.cos(angle),ry*Math.sin(angle));
+     c.rotate(Math.atan2(-ry*Math.cos(angle),rx*Math.sin(angle)));
+     c.scale(rx/200,rx/200);stroke(c,'M-7 -7L2 0L-7 7',p.tint,3.5);c.restore()
+   }
+   for(let i=0;i<28;i++){
+     const angle=TAU*i/28;
+     disc(c,rx*Math.cos(angle),ry*Math.sin(angle),i%7?1.2:2.8,'#fffcdfa0')
+   }
+ }
+ c.restore();
+ return {x:rx*Math.cos(a)-offset,y:ry*Math.sin(a),rx,ry,offset}
+}
+const globe=$('#globe'),system=$('#system'),nav=$('nav'),tools=$('.tools'),help=$('#help');
+let active=6,playing=!matchMedia('(prefers-reduced-motion: reduce)').matches,speed=1,showAxis=true,compare=false,clock=0,drag=null,proportional=true,innerOnly=false;
+const sizes=$('#sizes'),tempo=$('#tempo');
+let hover=-1,locations=[],portraits=[],soloRadius=.119;
+function spinPeriod(p){return proportional?p.hours/3:5.2+1.5*Math.log2(p.hours/9.925)}
+function orbitPeriod(p){return proportional?NEPTUNE_SECONDS*(p.days/days[7]):15+4.2*Math.log2(p.days/88)}
+function duration(p){
+ const seconds=orbitPeriod(p)/speed,whole=Math.round(seconds);
+ if(seconds<60)return Number(seconds.toFixed(2))+' 秒';
+ return Math.floor(whole/60)+' 分鐘'+(whole%60?' '+whole%60+' 秒':'')
+}
+
+function renderSolo(c,w,h,p){
+ const rx=w*.286,ry=w*.225,slant=-.18;
+ for(const [i,[sx,sy]] of [[-.39,-.27],[.17,-.34],[.38,.24],[-.16,.32],[-.29,-.19],[.27,.31]].entries()){
+   star(c,w*sx,w*sy,w*(.009+.002*Math.sin(clock*2+i)),i%2?'#a8cef9':'#ffe18b')
+ }
+ c.save();c.rotate(slant);
+ const {x:u,y:v}=trajectory(c,p,rx,ry,true,false);
+ c.restore();
+ const x=u*Math.cos(slant)-v*Math.sin(slant),y=u*Math.sin(slant)+v*Math.cos(slant);
+ sun(c,0,0,w*.056,clock);
+ // Keep the whole character in view, including hands stretched above its pole.
+ const reach=2.17;
+ soloRadius=Math.min(.117,(Math.hypot(x,y)/w-.055)/reach,(.498-Math.abs(x/w))/reach,(h/(2*w)-.003-Math.abs(y/w))/reach);
+ drawPlanet(c,p,clock,x,y,soloRadius*w,'big')
+}
+function label(c,str,x,y,size,col,align='center'){
+ c.save();c.font='700 '+size+'px "Noto Sans TC",sans-serif';c.textAlign=align;c.textBaseline='middle';
+ c.lineWidth=4;c.lineJoin='round';c.strokeStyle='#101535e0';c.strokeText(str,x,y);
+ c.fillStyle=col;c.fillText(str,x,y);c.restore()
+}
+function renderGroup(c,w,h){
+ // Orthographic view: one AU has the same length on both screen axes.
+ const edge=Math.min(w,h),unit=(edge*.5-23)/(innerOnly?1.69:30.6);
+ const compact=w<450,fs=compact?11:14;
+ const group=innerOnly?planets.slice(0,4):planets;
+ locations=group.map(p=>{
+   const i=p.i,basis=elements[i],a=unit*semiMajor[i],e=eccentricity[i],b=a*Math.sqrt(1-e*e);
+   c.save();c.transform(...basis,0,0);
+   const orbit=trajectory(c,p,a,a,false,i===hover);
+   c.restore();
+   const x=orbit.x*basis[0]+orbit.y*basis[2],y=orbit.x*basis[1]+orbit.y*basis[3];
+   return {x,y,p,rx:a,ry:b,r:unit*meanRadius[i]/AU}
+ });
+ const solarRadius=unit*695700/AU;
+ glow(c,0,0,innerOnly?40:23,'#ffbd4380');
+ disc(c,0,0,solarRadius,'#ffde7d');
+ star(c,0,0,innerOnly?11:5.2,'#ffdf72');
+ for(const loc of locations){
+   const {p,x,y,r}=loc,focus=hover===p.i,cluster=!innerOnly&&p.i<4;
+   // The physical disk is subpixel at this scale. Crosshairs are UI marks.
+   disc(c,x,y,r,p.tint);
+   const m=cluster&&!focus?1.1:focus?5:3.1;
+   glow(c,x,y,4*m,p.tint+'9a');
+   disc(c,x,y,m,p.tint);
+   if(!cluster||focus){
+     c.beginPath();c.arc(x,y,m+3,0,TAU);c.lineWidth=1.2;c.strokeStyle=p.tint+'ad';c.stroke()
+   }
+ }
+ // Anchor inner labels outside the dense core and avoid rapidly jumping text.
+ const used=[{x:0,y:0,w:15,h:15}];
+ const left=compact?-.407*w:-Math.min(w*.41,edge*.59),line=compact?23:28;
+ if(!innerOnly)used.push({x:left,y:0,w:fs*1.6,h:line*2});
+ const schedule=innerOnly?locations:[...locations.slice(4)].reverse();
+ for(const l of schedule){
+   const {x,y,p}=l,tw=fs*1.58,th=fs*.75;
+   const d=Math.hypot(x,y)||1;
+   const opts=[[0,19],[0,-19],[tw+10,0],[-tw-10,0],[tw+7,15],[-tw-7,-15],[-tw-7,15],[tw+7,-15]];
+   let tag;
+   for(const [dx,dy] of opts){
+     const tx=x+dx,ty=y+dy;
+     if(Math.abs(tx)+tw>w/2-2||Math.abs(ty)+th>h/2-2)continue;
+     if(used.some(q=>Math.abs(q.x-tx)<q.w+tw&&Math.abs(q.y-ty)<q.h+th))continue;
+     if(locations.some(o=>o!==l&&Math.abs(o.x-tx)<tw+6&&Math.abs(o.y-ty)<th+6))continue;
+     tag={x:tx,y:ty,w:tw,h:th};break
+   }
+   if(!tag)tag={x:x*(1-21/d),y:y*(1-21/d),w:tw,h:th};
+   used.push(tag);l.tag=tag;
+   label(c,p.name,tag.x,tag.y,fs,hover===p.i?'#ffdc7d':p.tint)
+ }
+ if(!innerOnly){
+   // At the full scale the four inner orbits fit inside a few pixels.
+   for(const l of locations.slice(0,4)){
+     const {p,x,y}=l,ty=(p.i-1.5)*line,tx=left,focus=hover===p.i;
+     c.save();c.globalAlpha=focus?1:.45;
+     stroke(c,'M'+(tx+fs*1.44)+' '+ty+' L'+(tx+fs*2.1)+' '+ty+' L'+x+' '+y,p.tint,focus?1.8:.85);
+     c.restore();label(c,p.name,tx,ty,fs,focus?'#ffdf75':p.tint);
+     l.tag={x:tx,y:ty,w:fs*1.5,h:line*.5}
+   }
+ }
+ const au=innerOnly?.5:10,len=unit*au,ex=w*.49-5,ey=h*.5-10;
+ stroke(c,'M'+(ex-len)+' '+(ey-5)+'v5h'+len+'v-5','#b5caef',1.3);
+ label(c,au+' AU',ex-len/2,ey-13,11,'#c4d5ef')
+}
+function renderSizes(){
+ const cv=sizes,c=cv.getContext('2d'),w=cv.clientWidth,h=cv.clientHeight;
+ if(!w||!h)return;
+ c.setTransform(cv.width/w,0,0,cv.height/h,cv.width/2,cv.height/2);
+ c.clearRect(-w/2,-h/2,w,h);
+ const compact=w<465,fs=compact?12:15,numeral=compact?11:13;
+ // One screen scale per size view. Never clamp or adjust individual radii.
+ const ref=innerOnly?2:4;
+ const pxPerKm=Math.min(w/(innerOnly?9.6:9.4),h/(innerOnly?12.6:9.1))/meanRadius[ref];
+ const rows=innerOnly?[[0,1],[2,3]]:[[4,5],[0,1,2,3,6,7]];
+ const split=innerOnly?.5:.64;
+ portraits=[];
+ for(const [row,indices] of rows.entries()){
+   const top=h*((row?split:0)-.5),bottom=h*((row?1:split)-.5),n=indices.length;
+   const y=(top+bottom)*.5-(compact?15:20),caption=bottom-(compact?31:39);
+   for(const [slot,i] of indices.entries()){
+     const p=planets[i],x=w*((slot+.5)/n-.5),r=pxPerKm*meanRadius[i],focus=i===hover;
+     const small=compact&&n>2;
+     if(focus)glow(c,x,y,Math.max(30,r*2.4),p.tint+'4a');
+     drawPlanet(c,p,clock,x,y,r,'group');
+     label(c,p.name,x,caption,small?11:fs,focus?'#ffdf83':p.tint);
+     label(c,Math.round(meanRadius[i]*2).toLocaleString('en-US'),x,caption+(compact?16:21),small?10:numeral,'#ced9f3');
+     portraits.push({p,x,y,r,tag:{x,y:caption+7,w:w/n*.47,h:21}})
+   }
+ }
+}
+// A common, tilted orbital plane for the overview. The separate scale view
+// retains the physical dimensions and JPL orientation of every orbit.
+const overview=$('#overview');
+const tracks=[.178,.256,.358,.46,.593,.73,.863,1];
+const apparentRadii=[.023,.032,.039,.03,.073,.059,.045,.043];
+const startingAngles=[-18,4,27,49,79,100,116,132];
+let realistic=false,sceneStarted=false,overviewBodies=[],overviewAxes=false;
+function overviewAngle(p){
+ const m=(p.orbit-p.origin)*TAU,e=eccentricity[p.i];
+ let E=m;
+ for(let n=0;n<4;n++)E-=(E-e*Math.sin(E)-m)/(1-e*Math.cos(E));
+ return startingAngles[p.i]*rad-Math.atan2(Math.sqrt(1-e*e)*Math.sin(E),Math.cos(E)-e)
+}
+function renderOverview(c,w,h){
+ const narrow=w<630;
+ const radius=Math.min(w*.435,h*1.18);
+ const pitch=Math.min(narrow?.77:.54,h*.374/radius);
+ const perspective=narrow?.19:.265;
+ const center=-radius*pitch*perspective/(1-perspective*perspective);
+ const sunSize=radius*(narrow?.105:.097);
+ function project(i,theta){
+   const depth=tracks[i]*Math.sin(theta),k=1/(1-perspective*depth);
+   return {x:radius*tracks[i]*Math.cos(theta)*k,y:center+radius*pitch*depth*k,depth,k}
+ }
+ function arc(i,front){
+   const p=planets[i],selected=i===hover;
+   c.beginPath();
+   for(let j=0;j<=144;j++){
+     const pt=project(i,(front?1:-1)*j*Math.PI/144);
+     c.lineTo(pt.x,pt.y)
+   }
+   c.lineWidth=selected?2:front?1.25:1;
+   c.strokeStyle=selected?p.tint:(front?'#f2f6ffe0':'#d7e3ffc2');c.stroke()
+ }
+ glow(c,0,center,sunSize*3.25,'#ff88382d');
+ for(const p of planets)arc(p.i,false);
+ overviewBodies=planets.map(p=>{
+   const pt=project(p.i,overviewAngle(p));
+   return {...pt,p,r:radius*apparentRadii[p.i]*pt.k*(narrow?1.13:1)}
+ }).sort((a,b)=>a.depth-b.depth);
+ function body(l){
+   const {x,y,r,p}=l;
+   if(hover===p.i)glow(c,x,y,3*r,p.tint+'a0');
+   drawPlanet(c,p,clock,x,y,r,'orbit')
+ }
+ for(const l of overviewBodies)if(l.depth<0)body(l);
+ sun(c,0,center,sunSize,clock);
+ for(const p of planets)arc(p.i,true);
+ for(const l of overviewBodies)if(l.depth>=0)body(l);
+ const target=overviewBodies.find(l=>l.p.i===hover);
+ if(target){
+   const {p,x,y,r}=target;
+   const ty=y-2.12*r-15<-h/2+10?y+2.12*r+15:y-2.12*r-15;
+   label(c,p.name,x,Math.max(-h/2+13,Math.min(h/2-13,ty)),narrow?13:16,p.tint)
+ }
+}
+function syncView(){
+ const scene=compare&&!realistic;
+ $('#comparison').hidden=!realistic;
+ overview.hidden=realistic;
+ document.body.classList.toggle('panorama',scene);
+ $('#axis').setAttribute('aria-checked',scene?overviewAxes:showAxis);
+ for(const b of document.querySelectorAll('[data-scene]')){
+   b.setAttribute('aria-pressed',(b.dataset.scene==='scale')===realistic)
+ }
+ hover=-1;syncTempo()
+}
+for(const b of document.querySelectorAll('[data-scene]'))b.onclick=()=>{
+ realistic=b.dataset.scene==='scale';syncView();resize()
+};
+
+function render(){
+ const cv=compare?(realistic?system:overview):globe,c=cv.getContext('2d'),w=cv.clientWidth,h=cv.clientHeight;
+ if(!w||!h)return;
+ c.setTransform(cv.width/w,0,0,cv.height/h,cv.width/2,cv.height/2);
+ c.clearRect(-w/2,-h/2,w,h);
+ if(!compare)renderSolo(c,w,h,planets[active]);
+ else if(realistic){renderGroup(c,w,h);renderSizes()}
+ else renderOverview(c,w,h)
+}
+function resize(){
+ sky();
+ for(const cv of (compare?(realistic?[system,sizes]:[overview]):[globe])){
+ const dpr=Math.min(2.5,Math.max(1.5,devicePixelRatio));
+ cv.width=Math.round(cv.clientWidth*dpr);cv.height=Math.round(cv.clientHeight*dpr);
+ }
+ render()
+}
+function select(i){
+ active=(i+8)%8;
+ const p=planets[active];p.phase=0;
+ document.documentElement.style.setProperty('--tint',p.tint);
+ $('#english').textContent=p.en.toUpperCase();$('#name').textContent=p.name;$('#verb span').textContent=p.verb;
+ $('#story').innerHTML=p.story;$('#deg').textContent=p.tilt+'°';
+ const units=str=>str.replace(/[^\d.]+/g,s=>'<span>'+s+'</span>');
+ $('#period').innerHTML=units(p.period);$('#yearMark').innerHTML=units(p.year);
+ globe.setAttribute('aria-label',p.name+'繞太陽公轉並自轉，傾角 '+p.tilt+' 度。拖曳可旋轉，左右鍵切換行星。');
+ for(const [j,el] of [...nav.children].entries())el.setAttribute('aria-current',j===active);
+ if(compare)changeMode();else {syncTempo();render()}
+}
+function changeMode(){
+ compare=!compare;hover=-1;$('#solo').hidden=compare;$('#compare').hidden=!compare;
+ $('#app').classList.toggle('comparing',compare);
+ $(compare?'.overhead':'.copy').append(tools);
+ $(compare?'.overhead>div':'.copy').append(tempo);
+ if(compare&&!sceneStarted){
+   for(const p of planets)p.origin=p.orbit;
+   sceneStarted=true
+ }
+ syncView();
+ $('#mode span').textContent=compare?'單顆觀察':'八星比較';
+ resize();
+ if(innerWidth<=900)window.scrollTo(0,0)
+}
+function focusPlanet(i){
+ if(!compare||hover===i)return;
+ hover=i;render()
+}
+$('#zoom').onclick=()=>{
+ innerOnly=!innerOnly;
+ $('#zoom').setAttribute('aria-pressed',innerOnly);
+ $('#zoom span').textContent=innerOnly?'返回八星全景':'放大內行星';$('#plus').style.display=innerOnly?'none':'';
+ $('#system').setAttribute('aria-label',(innerOnly?'四顆內行星':'八大行星')+'公轉軌道與位置標記');
+ hover=-1;syncTempo();render()
+};
+function hit(e){
+ const b=e.currentTarget.getBoundingClientRect(),x=e.clientX-b.left-b.width/2,y=e.clientY-b.top-b.height/2;
+ let best=-1,dist=Infinity;
+ for(const l of (e.currentTarget===overview?overviewBodies:e.currentTarget===system?locations:portraits)){
+   if(l.tag&&Math.abs(x-l.tag.x)<l.tag.w&&Math.abs(y-l.tag.y)<l.tag.h)return l.p.i;
+   const d=Math.hypot(x-l.x,y-l.y);
+   if(d<Math.max(16,l.r*1.6)&&d<dist){best=l.p.i;dist=d}
+ }
+ return best
+}
+for(const cv of [overview,system,sizes]){
+ cv.onpointermove=e=>{const i=hit(e);cv.style.cursor=i<0?'default':'pointer';focusPlanet(i)};
+ cv.onpointerleave=()=>focusPlanet(-1);
+ cv.onclick=e=>{const i=hit(e);if(i!==-1)select(i)}
+}
+for(const p of planets){
+ const btn=document.createElement('button'),pic=surface(244,200),note=document.createElement('small');
+ btn.className='planet';btn.style.setProperty('--tone',p.tint);
+ note.append('自轉 '+p.period,document.createElement('br'),'公轉 '+p.year);
+ btn.append(pic,p.name,note);nav.append(btn);btn.onclick=()=>select(p.i);
+ btn.onpointerenter=btn.onfocus=()=>focusPlanet(p.i);
+ btn.onpointerleave=btn.onblur=()=>focusPlanet(-1);
+ drawPlanet(pic.getContext('2d'),p,0,122,100,54,'thumb')
+}
+function syncPlay(){
+ $('#play path').setAttribute('d',playing?'M3 3Q3 2 4 2H7Q8 2 8 3V17Q8 18 7 18H4Q3 18 3 17ZM12 3Q12 2 13 2H16Q17 2 17 3V17Q17 18 16 18H13Q12 18 12 17Z':'M4 3Q4 1 6 2L18 9Q20 10 18 11L6 18Q4 19 4 17Z');
+ $('#play span').textContent=playing?'暫停':'播放'
+}
+function setRate(n){
+ speed=n;
+ for(const b of document.querySelectorAll('[data-rate]'))b.setAttribute('aria-pressed',Number(b.dataset.rate)===speed);
+ syncTempo();if(!playing)render()
+}
+function syncTempo(){
+ const p=planets[compare?(realistic&&innerOnly?3:7):active];
+ $('#scale').textContent=p.name+'公轉一圈 '+duration(p)+(compare?(realistic?' · 點行星看特寫':' · 大小與間距為示意'):'')
+}
+for(const b of document.querySelectorAll('[data-rate]'))b.onclick=()=>setRate(+b.dataset.rate);
+$('#ratio').onclick=()=>{
+ proportional=!proportional;$('#ratio').setAttribute('aria-pressed',proportional);
+ $('#ratio span').textContent=proportional?'週期比例':'示意速度';setRate(speed);resize()
+};
+$('#mode').onclick=changeMode;
+$('#play').onclick=()=>{playing=!playing;syncPlay()};
+$('#axis').onclick=()=>{
+ const scene=compare&&!realistic;
+ if(scene)overviewAxes=!overviewAxes;else showAxis=!showAxis;
+ $('#axis').setAttribute('aria-checked',scene?overviewAxes:showAxis);render()
+};
+$('#info').onclick=()=>help.showModal();$('#close').onclick=()=>help.close();
+help.onclick=e=>{if(e.target===help&&e.clientX!==0){const b=help.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)help.close()}};
+$('#full').hidden=!document.fullscreenEnabled;
+$('#full').onclick=async()=>{
+ try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen()}
+ catch{$('#full').hidden=true}
+};
+document.addEventListener('fullscreenchange',()=>{
+ const isFull=!!document.fullscreenElement;
+ $('#full').title=isFull?'退出全螢幕':'全螢幕';$('#full').setAttribute('aria-label',$('#full').title);
+ $('#full path').setAttribute('d',isFull?'M4 8h4V4m12 4h-4V4M8 20v-4H4m16 0h-4v4':'M8 4H4v4m12-4h4v4M4 16v4h4m8 0h4v-4')
+});
+document.addEventListener('keydown',e=>{
+ if(help.open||e.altKey||e.ctrlKey||e.metaKey)return;
+ if(e.code==='Space'&&!e.repeat&&!e.target.closest('button')){e.preventDefault();$('#play').click()}
+ if(e.key==='Escape'&&compare)changeMode();
+ if(!compare&&['ArrowLeft','ArrowRight'].includes(e.key)){
+   e.preventDefault();select(active+(e.key==='ArrowLeft'?-1:1));if(nav.contains(document.activeElement))nav.children[active].focus()
+ }
+});
+globe.onpointerdown=e=>{
+ if(!e.isPrimary||e.button!==0)return;
+ globe.setPointerCapture(e.pointerId);drag={id:e.pointerId,x:e.clientX,y:e.clientY}
+};
+globe.onpointermove=e=>{
+ if(!drag||e.pointerId!==drag.id)return;
+ const p=planets[active],d=(e.clientX-drag.x)*Math.cos(p.a)+(e.clientY-drag.y)*Math.sin(p.a);
+ p.phase=(p.phase+d/(TAU*soloRadius*globe.getBoundingClientRect().width))%1;
+ drag.x=e.clientX;drag.y=e.clientY;render()
+};
+globe.onlostpointercapture=()=>{drag=null};
+function advance(dt){
+ const sim=dt*speed;
+ clock+=sim;
+ for(const p of planets){
+   p.phase=(p.phase+sim/spinPeriod(p))%1;
+   p.orbit=(p.orbit+sim/orbitPeriod(p))%1;
+ }
+}
+let last=performance.now(),lastDraw=0;
+document.addEventListener('visibilitychange',()=>{last=performance.now()});
+function tick(now){
+ const dt=Math.max(0,(now-last)/1000);last=now;
+ if(playing&&!drag&&!help.open&&!document.hidden){
+   advance(dt);
+   if(now-lastDraw>1000/60-1){render();lastDraw=now}
+ }
+ requestAnimationFrame(tick)
+}
+window.addEventListener('resize',resize);$('.copy').append(tempo);syncPlay();setRate(1);select(6);resize();requestAnimationFrame(tick)
+if(location.hash==='#overview')changeMode();
+</script>
+</body>
+</html>
